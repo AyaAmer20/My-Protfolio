@@ -1,0 +1,342 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+/* Start Nav */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+ 
+}
+.logo img{
+    width: 50%;
+}
+.home ul{
+    display: flex;
+    list-style: none;   
+}
+
+.home ul li a{
+    text-decoration: none;
+    margin: 50px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #06435f;
+    
+}
+.home ul li a:hover{
+    color: rgb(250, 209, 148);
+
+}
+/* end Nav*/
+/* open header*/
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+
+    background-color: #06435f;
+    background-size: 100%;
+}
+.imgme img{
+    width: 80% ;
+    border-radius: 100%;
+    padding: 20px;
+}
+.aboutme{
+    padding: 50px;
+    margin: 50px;
+}
+.aboutme h1{
+    color: antiquewhite;
+    font-size: 70px;
+}
+.aboutme p{
+    color: aliceblue;
+    font-size: 40px;
+}
+.aboutme a{
+    font-size: 40px;
+    text-align: center;
+    padding: 5px;
+    text-decoration: none;
+    color: #06435f;
+    background-color: antiquewhite;
+    border-radius: 15%;
+}
+/* end header */
+/* start main*/
+.Aboutall{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    background-color: rgb(255, 228, 187);
+
+}
+.Aboutme  h2{
+    font-size: 50px;
+    color:#06435f ;
+    text-align: center;
+
+}
+.Aboutme p{
+    font-size: 30px;
+    font-weight: bolder;
+    padding: 30px;
+}
+.Aboutme a{
+    font-size: 40px;
+    text-align: center;
+    padding: 10px;
+    margin: 290px;
+    text-decoration: none;
+    color:  antiquewhite;
+    background-color:#06435f ;
+    border-radius: 15%;
+
+}
+.skills h3{
+    font-size: 50px;
+    color:#06435f ;
+    text-align: center;
+}
+.logos{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    padding: 40px;
+}
+.logos span img{
+    width: 80px;
+}
+.logos span p{
+    text-align: center;
+}
+.Project{
+        background-color: rgb(255, 228, 187);
+}
+.Project h4{
+    text-align: center;
+     font-size: 50px;
+    color:#06435f
+}
+.anlog2{
+    font-size: 20px;
+    padding: 30px;
+    margin: 30px;
+    border: 0.5px #ce9f72 solid;
+    border-radius: 20px;
+    background-color: #f7f2f3;
+       
+}
+.anlog2 h5{
+    font-size: 20px;
+}
+.imge3{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    border: 1 #e18934 solid;
+    border-radius: 50;
+    background-color: rgb(253, 214, 155);
+
+}
+.imge3 img{
+    width: 100%;
+    height: 50%;
+}
+.anlog2 a{
+    text-decoration: none;
+    margin: 50px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #06435f;
+}
+/* ======== Media Queries for Responsiveness ======== */
+
+@media (max-width: 1024px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .imgme img {
+        width: 250px;
+        margin-bottom: 20px;
+    }
+
+    .aboutme {
+        padding: 30px;
+        margin: 20px;
+    }
+
+    .aboutme h1 {
+        font-size: 50px;
+    }
+
+    .aboutme p {
+        font-size: 30px;
+    }
+
+    .Aboutall {
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .logos {
+        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+        gap: 20px;
+    }
+
+    .imge3 {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .Project h4 {
+        font-size: 40px;
+    }
+
+    .Aboutme h2 {
+        font-size: 40px;
+    }
+
+    .Aboutme p {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    .Aboutme a {
+        margin: 20px auto;
+        font-size: 25px;
+    }
+}
+.homes ul{
+    display: flex;
+    list-style: none;   
+    padding: 30px;
+}
+
+.homes ul li a{
+    text-decoration: none;
+    margin: 50px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #06435f;
+    
+}
+.homes ul li a:hover{
+    color: rgb(250, 209, 148);
+
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home ul {
+        flex-direction: column;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .home ul li a {
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    .aboutme h1 {
+        font-size: 40px;
+    }
+
+    .aboutme p {
+        font-size: 18px;
+    }
+
+    .aboutme a {
+        font-size: 18px;
+        padding: 8px 15px;
+    }
+
+    .skills h3 {
+        font-size: 35px;
+    }
+
+    .Project h4 {
+        font-size: 30px;
+    }
+
+    .anlog2 {
+        font-size: 16px;
+        padding: 15px;
+        margin: 15px;
+    }
+
+    .anlog2 h5 {
+        font-size: 16px;
+    }
+
+    .anlog2 a {
+        font-size: 18px;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .aboutme h1 {
+        font-size: 30px;
+    }
+
+    .aboutme p {
+        font-size: 16px;
+    }
+
+    .Aboutme h2 {
+        font-size: 30px;
+    }
+
+    .Aboutme p {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .Aboutme a, .aboutme a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    .skills h3 {
+        font-size: 25px;
+    }
+
+    .Project h4 {
+        font-size: 25px;
+    }
+
+    .logos span img {
+        width: 60px;
+    }
+}
+@media (max-width: 768px) {
+  .homes ul {
+    flex-direction: column;  
+    align-items: center;     
+    padding: 15px;
+  }
+
+  .homes ul li a {
+    margin: 15px 0;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .homes ul li a {
+    font-size: 18px;
+    margin: 10px 0;
+  }
+}
+
+
+/*end main*/
